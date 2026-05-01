@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbars="vertical"
+    android:fadeScrollbars="false"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="80dp">
+
+        <TextView
+            android:id="@+id/textViewdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selected Date"
+            android:textSize="20sp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/buttonDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Date"/>
+
+        <Button
+            android:id="@+id/buttonFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open File Handling"/>
+
+        <Button
+            android:id="@+id/btnGoToNotification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Go to Notification Activity"/>
+
+        <Button
+            android:id="@+id/btnCamera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Camera App"/>
+
+        <Button
+            android:id="@+id/btnSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SeekBar Example"/>
+
+        <Button
+            android:id="@+id/btnRatingBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RatingBar Example"/>
+
+        <Button
+            android:id="@+id/btnMultithreading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Multithreading Example"/>
+
+        <Button
+            android:id="@+id/btnDatabase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Database Handling"/>
+
+        <Button
+            android:id="@+id/btnDigitalClock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Digital Clock"/>
+
+        <Button
+            android:id="@+id/btnAnalogClock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analog Clock"/>
+
+        <Button
+            android:id="@+id/btnLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Linear Layout"/>
+
+        <Button
+            android:id="@+id/btnRelativeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Relative Layout"/>
+
+        <Button
+            android:id="@+id/btnConstraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Constraint Layout"/>
+
+        <Button
+            android:id="@+id/btnFrameLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Frame Layout"/>
+
+        <Button
+            android:id="@+id/btnTableLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Table Layout"/>
+
+        <Button
+            android:id="@+id/btnAbsoluteLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Absolute Layout"/>
+
+        <Button
+            android:id="@+id/btnListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="List View"/>
+
+        <Button
+            android:id="@+id/btnGridView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Grid View"/>
+
+    </LinearLayout>
+</ScrollView>

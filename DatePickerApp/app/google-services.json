@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770029355930",
+    "project_id": "datepickerapp-d35a8",
+    "storage_bucket": "datepickerapp-d35a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770029355930:android:31e58dde6eadd7a4a3b023",
+        "android_client_info": {
+          "package_name": "com.example.datepickerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgTjDUttr33BeIebdXl4DPkU51H7VoikU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
